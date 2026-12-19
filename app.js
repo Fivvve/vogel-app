@@ -1,6 +1,6 @@
 const POST_TYPE = 'trip';
 const TAXONOMY = 'difficulty';
-const API = '/wp-json/wp/v2/';
+const API = new URL( '../wp-json/wp/v2/', window.location.href ).href;
 
 let activeTermId = null;
 let searchQuery = '';
